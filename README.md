@@ -20,6 +20,10 @@ Une implémentation interactive du **Jeu de la vie de Conway**, avec un moteur s
 ## Démarrage
 
 ```sh
+git clone <this-repository-url>
+cd <repository-name>
+npm i
+npm run dev
 npm i
 npm run dev
 ```
