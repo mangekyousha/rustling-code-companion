@@ -22,9 +22,7 @@ Une implémentation interactive du **Jeu de la vie de Conway**, avec un moteur s
 ```sh
 git clone https://github.com/mangekyousha/rustling-code-companion
 cd rustling-code-companion
-npm i
-npm run dev
-npm i
+npm install
 npm run dev
 ```
 
