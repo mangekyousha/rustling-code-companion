@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Simulation en Rust (WebAssembly)
+
+- La logique du jeu vit dans `rust/life` ; ne la réécris pas en TypeScript. Pourquoi : le projet existe pour faire tourner du Rust dans le navigateur.
+- Après toute modification du Rust, lance `scripts/build-wasm.sh` : il exécute `cargo test`, recompile et met à jour `public/wasm/life_bg.wasm` et `src/lib/wasm/life/`. Pourquoi : pas de rechargement automatique, et ces fichiers générés ne s'éditent pas à la main.
+- Le module se charge uniquement côté navigateur (import dynamique dans un `useEffect`). Pourquoi : le serveur ne doit jamais embarquer de `.wasm`.
