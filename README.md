@@ -20,8 +20,8 @@ Une implémentation interactive du **Jeu de la vie de Conway**, avec un moteur s
 ## Démarrage
 
 ```sh
-git clone <this-repository-url>
-cd <repository-name>
+git clone https://github.com/mangekyousha/rustling-code-companion
+cd rustling-code-companion
 npm i
 npm run dev
 npm i
